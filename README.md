@@ -11,6 +11,11 @@ Hi, I'm Avika!👋🏻
 
 🎯 My goals
 * Become a skilled software developer.
-* build real world projects.
-* hhshshsh
-* 
+* Build real world projects.
+* Improve my problem slving skills.
+* Contribute to open source projects.
+
+🫱🏻‍🫲🏼  Connect with Me
+Feel free to explore my repositories and follow my learning journey!
+
+Thanks for visting my profile!✨
