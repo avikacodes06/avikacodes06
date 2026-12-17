@@ -12,5 +12,5 @@ Hi, I'm Avika!👋🏻
 🎯 My goals
 * Become a skilled software developer.
 * build real world projects.
-* 
+* hhshshsh
 * 
